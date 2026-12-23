@@ -15,6 +15,11 @@
 //! `lookup` (id → titles, synopsis, genres, rating, cover) and the
 //! automatic `find_movie` / `find_series`.
 
+#![cfg_attr(
+    not(test),
+    warn(clippy::unwrap_used, clippy::expect_used, clippy::panic)
+)]
+
 use std::sync::Once;
 
 use async_trait::async_trait;
